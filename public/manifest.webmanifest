@@ -1,0 +1,16 @@
+{
+  "name": "Ruwan",
+  "short_name": "Ruwan",
+  "description": "AI flood forecasting that uses rainfall, river-gauge and terrain data to produce street-level flood forecasts, with SMS alerts and dashboards that help emergency teams warn communities early enough to act.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060c18",
+  "theme_color": "#060c18",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
