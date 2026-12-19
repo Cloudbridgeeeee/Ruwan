@@ -1,4 +1,4 @@
-# Ruwan — proposed AWS architecture
+# Ruwan: proposed AWS architecture
 
 Ruwan is designed on AWS to ingest gauge and rainfall data in real time, run hydrological models on every update and deliver alerts reliably when networks are under strain.
 
@@ -59,16 +59,16 @@ Drafts clear alert wording and situation reports from approved forecasts, always
 
 ## Principles
 
-- **Every alert traceable** — Each SMS links to the forecast and approval behind it.
-- **Resilient delivery** — Alerts are queued and retried when networks are congested.
-- **Consent-based contacts** — Communities opt in to alerts; numbers are protected.
+- **Every alert traceable**. Each SMS links to the forecast and approval behind it.
+- **Resilient delivery**. Alerts are queued and retried when networks are congested.
+- **Consent-based contacts**. Communities opt in to alerts; numbers are protected.
 
 ## Safeguards
 
-- **Officials send alerts** — Ruwan drafts alerts. Authorised officials approve every message before it is sent.
-- **Uncertainty shown** — Forecasts carry uncertainty, and gauge gaps are clearly flagged.
-- **Complements national warnings** — Ruwan works alongside NiMet and NIHSA warnings, never in place of them.
-- **Protected contacts** — Phone numbers are opt-in, encrypted and used only for flood alerts.
+- **Officials send alerts**. Ruwan drafts alerts. Authorised officials approve every message before it is sent.
+- **Uncertainty shown**. Forecasts carry uncertainty, and gauge gaps are clearly flagged.
+- **Complements national warnings**. Ruwan works alongside NiMet and NIHSA warnings, never in place of them.
+- **Protected contacts**. Phone numbers are opt-in, encrypted and used only for flood alerts.
 
 ## MVP scope
 
